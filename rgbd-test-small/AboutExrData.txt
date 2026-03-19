@@ -1,0 +1,3 @@
+# A few things about the exr data
+robot depth range (0, 12.0), inf defined as 100, four same channels
+robot all-in-focus range (0, 1), linear space, convert to rgb space with a power of 1/2.2, Four channels with three bgr channel and a all-ones alpha channel.
